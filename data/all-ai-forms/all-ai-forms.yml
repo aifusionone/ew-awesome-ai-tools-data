@@ -1,0 +1,12 @@
+name: "ALL AI FORMS"
+description: "ALL AI FORMS is a hosted remote MCP server and free read-only catalog API by All AI LLC for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links."
+source_url: "https://allaiforms.com"
+featured: false
+category:
+  - "legal"
+tags:
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/allaiforms.com.ico"
+markdown: "## Overview\n\nALL AI FORMS is a hosted remote MCP server and catalog API by All AI LLC for searching 7,727 blank U.S. government and court forms, contract templates and guides. Search accepts plain questions, and results can be browsed by category and by state, with the issuer and official source for each form. ALL AI FORMS is an independent private company, not a government agency and not a law firm.\n\n## Pricing\n\nCatalog search and MCP access are free and read-only. Full access is a $4.99 one-time purchase.\n\n## Links\n\n- Website: <https://allaiforms.com>\n- MCP endpoint: <https://allaiforms.com/mcp>\n- Catalog API: <https://allaiforms.com/api/forms>\n- Developers: <https://allaiforms.com/developers/>\n\nListed under Legal & Contracts.\n"
+updated_at: "2026-12-22 14:30"
